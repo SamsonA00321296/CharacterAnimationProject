@@ -1,4 +1,4 @@
-Character Creation & Rigging
+# Character Creation & Rigging
 
 ![Model in blender with skeleton visable](https://github.com/SamsonA00321296/CharacterAnimationProject/blob/Development/Animation%20Project%20Media/ModelWithRig.png)
 
