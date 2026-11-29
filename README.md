@@ -7,4 +7,4 @@
 Here we have a character loosely based on Jim Carrey.
 This was created in MakeHuman then exported to blender for rigging and animation.
 
-![Video displaying several animations in blender](https://raw.githubusercontent.com/SamsonA00321296/CharacterAnimationProject/Development/Animation%20Project%20Media/Animation%20Selection.mp4)
+![Video displaying several animations in blender](https://raw.githubusercontent.com/SamsonA00321296/CharacterAnimationProject/main/Animation%20Project%20Media/AnmiationSelectionCrunched.mp4)
